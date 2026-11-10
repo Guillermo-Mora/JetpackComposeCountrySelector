@@ -20,8 +20,8 @@ A **native searchable dropdown menu** built with **Jetpack Compose** and **Kotli
 
 ---
 
-## 📸 Demo
+## Demo
 
 <p align="center">
-  <img src="example.png" alt="Jetpack Compose Country Selector demo" width="360"/>
+  <img src="gif.gif" alt="Jetpack Compose Country Selector demo" width="360"/>
 </p>
