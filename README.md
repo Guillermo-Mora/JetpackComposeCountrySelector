@@ -23,5 +23,5 @@ A **native searchable dropdown menu** built with **Jetpack Compose** and **Kotli
 ## 📸 Demo
 
 <p align="center">
-  <img src="demo_gif.gif" alt="Jetpack Compose Country Selector demo" width="360"/>
+  <img src="example.png" alt="Jetpack Compose Country Selector demo" width="360"/>
 </p>
